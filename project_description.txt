@@ -1,0 +1,58 @@
+AI IMAGE GENERATOR PROJECT
+
+Project Name:
+AI Image Generator using Stable Diffusion
+
+Description:
+This project is a text-to-image generation application built using Stable Diffusion models that generates images from user prompts through a Streamlit web interface.
+
+Features:
+- Text-to-image generation
+- Negative prompts
+- Adjustable image dimensions
+- Guidance scale control
+- Inference step customization
+- Download generated images
+- GPU acceleration using CUDA
+
+Technologies Used:
+Python
+PyTorch
+Streamlit
+Hugging Face Diffusers
+Stable Diffusion v1.5
+Stable Diffusion XL
+CUDA
+
+Project Workflow:
+User Prompt → Stable Diffusion Model → Image Generation → Output Display → Download
+
+Supported Image Types:
+- Realistic images
+- Anime images
+- Cartoon images
+- Devotional artwork
+- Fantasy art
+- Creative designs
+
+Challenges Faced:
+- CUDA out of memory issues
+- SDXL optimization on 4GB GPU
+- Prompt accuracy improvements
+
+Solutions:
+- Attention slicing
+- VAE slicing
+- Lower resolution generation
+- Model switching based on use case
+
+Future Improvements:
+- LoRA integration
+- ControlNet
+- Image-to-image generation
+
+Run Command:
+python -m streamlit run app/streamlit_app.py
+
+Output:
+Generated images are stored in the outputs folder.
